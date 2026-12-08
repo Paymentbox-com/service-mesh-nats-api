@@ -1,5 +1,8 @@
 # Service Mesh NATS API
 
+> This repository has moved to [service-mesh-nats/spec](https://github.com/Paymentbox-com/service-mesh-nats/tree/main/spec) and is archived. Its releases are
+> tagged `spec/vX.Y.Z`.
+
 The Service Mesh NATS API specifies how a transport implements the
 [Service Mesh API Specification](https://github.com/Paymentbox-com/service-mesh-api)
 over NATS. Implementations in different languages that follow it read the
